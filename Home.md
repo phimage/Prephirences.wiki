@@ -6,6 +6,8 @@
 
 ### 2.0.3
 - add example projects to close #3
+- operator or subscript to archive object
+- allow to use for on prepherence without getting dico first
 
 ### 2.1.0
 - change `func dictionary()` to `var` ?
