@@ -6,7 +6,7 @@
 
 ### 2.0.3
 - [x] operator or subscript to archive object
-- [ ] `PreferencesController` to allow binding on all `PreferencesType` (inspired from `NSUserDefaultsController`)
+- [ ] `PreferencesController` to allow binding on all `PreferencesType` (inspired from `NSUserDefaultsController`) for OSX
 - [ ] add example projects to close #3
 
 ### 2.1.0
