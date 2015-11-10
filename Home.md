@@ -5,8 +5,8 @@
 - [x] use protocol extension to remove some code on `PreferenceType` and allow to create custom one without implementing all the methods
 
 ### 2.0.3
-- [x] operator or subscript to archive object
-- [ ] `PreferencesController` to allow binding on all `PreferencesType` (inspired from `NSUserDefaultsController`) for OSX
+- [x] operator or subscript to archive/convert object
+- [x] `PreferencesController` to allow binding on all `PreferencesType` (inspired from `NSUserDefaultsController`) for OSX
 - [ ] add example projects to close #3
 
 ### 2.1.0
