@@ -6,6 +6,9 @@
 ### 2.0.3
 - [x] operator or subscript to archive/convert object
 - [x] `PreferencesController` to allow binding on all `PreferencesType` (inspired from `NSUserDefaultsController`) for OSX
+- [x] any object could conform to `PreferencesType` by extending `ReflectingPreferences`
+
+### 2.0.4
 - [ ] add example projects to close #3
 
 ### 2.1.0
