@@ -9,6 +9,10 @@
 - [x] any object could conform to `PreferencesType` by extending `ReflectingPreferences`
 
 ### 2.0.4
+- [x] NSBundle and application informations
+- [x] Carthage
+
+### 2.0.5
 - [ ] add example projects to close #3
 
 ### 2.1.0
