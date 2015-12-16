@@ -13,6 +13,9 @@
 - [x] Carthage
 
 ### 2.0.5
+- [x] Collection adapter : Element of collection, using closure, must be able to return a key and a value
+
+### 2???
 - [ ] add example projects to close #3
 
 ### 2.1.0
